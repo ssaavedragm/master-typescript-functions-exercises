@@ -1,6 +1,6 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
 function isOldEnoughToDrinkAndDrive(age) {
-    // your code here
+    // Beber y conducir siempre es ilegal en EE. UU., sin importar la edad.
     return false;
 }

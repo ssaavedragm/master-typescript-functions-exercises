@@ -1,6 +1,13 @@
 function computeAverageOfNumbers(nums: number[]): number {
-  // your code here
-  return 0;
+  if (nums.length === 0) {
+    return 0;
+  }
+
+  let sum = 0;
+  for (const num of nums) {
+    sum += num;
+  }
+  return sum / nums.length;
 }
 
 export {};
